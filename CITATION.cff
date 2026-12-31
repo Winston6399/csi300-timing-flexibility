@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the working paper below if you use these results, data tables or replication materials."
+title: "When an Investor Can Wait One More Day: Calendar Returns and the Value of Conditioning on Public Information"
+authors:
+  - family-names: "Zhang"
+    given-names: "Shifan"
+version: "v4"
+date-released: "2026-11-26"
+repository-code: "https://github.com/Winston6399/csi300-timing-flexibility"
+commit: "6f99c841f55e9d80a4a0b85880dca2f963694c86"
+url: "https://github.com/Winston6399/csi300-timing-flexibility/tree/6f99c841f55e9d80a4a0b85880dca2f963694c86"
+keywords:
+  - "CSI 300"
+  - "index reconstitution"
+  - "market timing"
+  - "event study"
+preferred-citation:
+  type: unpublished
+  title: "When an Investor Can Wait One More Day: Calendar Returns and the Value of Conditioning on Public Information"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Shi-Fan"
+  year: 2026
+  month: 11
+  notes: "Working paper, November 2026. The PDF is in paper/main.pdf inside the v4 archive."
+  url: "https://github.com/Winston6399/csi300-timing-flexibility/blob/6f99c841f55e9d80a4a0b85880dca2f963694c86/csi300-timing-flexibility-v4.zip"
